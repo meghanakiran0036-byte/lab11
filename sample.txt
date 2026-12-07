@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 hello world
 i am loose
+=======
+hiiii i am meghana
+>>>>>>> branch1
